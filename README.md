@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-MABR071112MOCRTSA6
+MABR071112MOCRTSA6
